@@ -1,0 +1,91 @@
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme {
+    --color-bg-page: var(--bg-page);
+    --color-bg-surface: var(--bg-surface);
+    --color-bg-surface-muted: var(--bg-surface-muted);
+    --color-bg-overlay: var(--bg-overlay);
+
+    --color-text-primary: var(--text-primary);
+    --color-text-secondary: var(--text-secondary);
+    --color-text-muted: var(--text-muted);
+    --color-text-inverse: var(--text-inverse);
+
+    --color-border-default: var(--border-default);
+    --color-border-strong: var(--border-strong);
+
+    --color-brand: var(--brand);
+    --color-brand-hover: var(--brand-hover);
+    --color-brand-soft: var(--brand-soft);
+
+    --color-success: var(--success);
+    --color-success-soft: var(--success-soft);
+    --color-warning: var(--warning);
+    --color-warning-soft: var(--warning-soft);
+    --color-danger: var(--danger);
+    --color-danger-soft: var(--danger-soft);
+    --color-info: var(--info);
+    --color-info-soft: var(--info-soft);
+
+    --color-focus-ring: var(--focus-ring);
+}
+
+:root {
+    --bg-page: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-surface-muted: #f1f5f9;
+    --bg-overlay: color-mix(in oklab, #020617 45%, transparent);
+
+    --text-primary: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --text-inverse: #ffffff;
+
+    --border-default: #cbd5e1;
+    --border-strong: #94a3b8;
+
+    --brand: #2563eb;
+    --brand-hover: #1d4ed8;
+    --brand-soft: #dbeafe;
+
+    --success: #047857;
+    --success-soft: #d1fae5;
+    --warning: #b45309;
+    --warning-soft: #fef3c7;
+    --danger: #be123c;
+    --danger-soft: #ffe4e6;
+    --info: #0e7490;
+    --info-soft: #cffafe;
+
+    --focus-ring: #0ea5e9;
+}
+
+[data-theme='dark'] {
+    --bg-page: #020617;
+    --bg-surface: #0f172a;
+    --bg-surface-muted: #1e293b;
+    --bg-overlay: color-mix(in oklab, #000000 70%, transparent);
+
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --text-inverse: #020617;
+
+    --border-default: color-mix(in oklab, #334155 65%, transparent);
+    --border-strong: color-mix(in oklab, #475569 75%, transparent);
+
+    --brand: #60a5fa;
+    --brand-hover: #93c5fd;
+    --brand-soft: color-mix(in oklab, #1e3a8a 70%, transparent);
+
+    --success: #34d399;
+    --success-soft: color-mix(in oklab, #064e3b 70%, transparent);
+    --warning: #fbbf24;
+    --warning-soft: color-mix(in oklab, #78350f 70%, transparent);
+    --danger: #fb7185;
+    --danger-soft: color-mix(in oklab, #881337 70%, transparent);
+    --info: #22d3ee;
+    --info-soft: color-mix(in oklab, #083344 70%, transparent);
+
+    --focus-ring: #38bdf8;
+}
